@@ -1,7 +1,7 @@
 {
-  "versionCode": 1000,
-  "versionName": "10.0.0-production",
+  "versionCode": 1001,
+  "versionName": "10.0.1-production",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "630e181cdb2a0dde78252175bb6e82a9740a0ba0653f47241706d0b7f90d2f8b",
-  "notes": "NEXORA 10.0.0-production release"
+  "sha256": "ac6d814d25516fd64694cb41b8c5351c577f99b704bfcf518495a0a8eec7545e",
+  "notes": "Fixed duplicate timeline ruler labels, missing/faint beat dots, pinch-zoom scrub lag, and bottom toolbar edge clipping."
 }
