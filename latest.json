@@ -1,7 +1,7 @@
 {
-  "versionCode": 1003,
-  "versionName": "10.0.3-production",
+  "versionCode": 1004,
+  "versionName": "10.0.4-production",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "dfc4155662eb4df1c2a57093ebf0983077131ca16ebef8cef2290b9bfc337f06",
-  "notes": "Upgraded Glitch live preview, fixed effect bar padding & trim handles, added unwired-tool bug detector and combined report export."
+  "sha256": "80cdfed7d6dd4da04a76c67e6418f89fc908576e0928f8a0b7b29ae05bbad67e",
+  "notes": "NEXORA 10.0.4-production release"
 }
