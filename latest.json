@@ -2,6 +2,6 @@
   "versionCode": 1000,
   "versionName": "10.0.0-production",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "",
-  "notes": "Initial NEXORA V10 production baseline."
+  "sha256": "630e181cdb2a0dde78252175bb6e82a9740a0ba0653f47241706d0b7f90d2f8b",
+  "notes": "NEXORA 10.0.0-production release"
 }
