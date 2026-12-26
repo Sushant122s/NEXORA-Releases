@@ -1,7 +1,7 @@
 {
-  "versionCode": 1011,
-  "versionName": "10.0.11-production",
+  "versionCode": 1012,
+  "versionName": "10.0.12-production",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "6997a62b93da8aba3f4291f0c6dfe2ef32f6c405eb822df51d2d6ab975caa6d8",
-  "notes": "NEXORA 10.0.11-production release"
+  "sha256": "d429668d58075f97348a479c876db3b13d64e9eb33bb2ae25a1f3192e5a76137",
+  "notes": "NEXORA 10.0.12-production release"
 }
