@@ -1,7 +1,7 @@
 {
-  "versionCode": 1160,
-  "versionName": "11.6.0-studio",
+  "versionCode": 1170,
+  "versionName": "11.7.0-studio",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "516c34ddb468397ea55b80c41eb8e5183bf059cebe6b00cf6be9468999e0e6cf",
-  "notes": "NEXORA 11.6.0-studio release"
+  "sha256": "f3216fcb949cac8e208d7050b2174486b383c27b63f0fd5dda1cb51061039930",
+  "notes": "NEXORA 11.7.0-studio release"
 }
