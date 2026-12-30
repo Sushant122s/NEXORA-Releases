@@ -1,7 +1,7 @@
 {
-  "versionCode": 1260,
-  "versionName": "12.6.0-studio",
+  "versionCode": 1270,
+  "versionName": "12.7.0-studio",
   "apkUrl": "https://github.com/Sushant122s/NEXORA-Releases/releases/latest/download/NEXORA.apk",
-  "sha256": "8ab076d938013f25609ff5b69bb53cf6e46c56040d0a389426f40b44db81b66a",
-  "notes": "NEXORA 12.6.0-studio release"
+  "sha256": "986ceb38d8fbc02e72858f5f78a1d2eeabd072794763e06867b3f537f9b6fa3e",
+  "notes": "NEXORA 12.7.0-studio release"
 }
